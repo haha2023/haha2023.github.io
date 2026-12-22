@@ -2,8 +2,8 @@
   "apps": {
     "stubbook": {
       "adsEnabled": true,
-      "bannerAdUnitId": "ca-app-pub-3940256099942544/2934735716",
-      "rewardedAdUnitId": "ca-app-pub-3940256099942544/1712485313"
+      "bannerAdUnitId": "ca-app-pub-1051945050543673~7934151016",
+      "rewardedAdUnitId": "ca-app-pub-1051945050543673~7934151016"
     },
     "your_next_app": {
       "adsEnabled": true,

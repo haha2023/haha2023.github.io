@@ -6,9 +6,9 @@
       "rewardedAdUnitId": "ca-app-pub-1051945050543673/6087551027"
     },
     "acorn_merge": {
-      "adsEnabled": false,
-      "bannerAdUnitId": "ca-app-pub-xxxx/1111",
-      "rewardedAdUnitId": "ca-app-pub-xxxx/2222"
+      "adsEnabled": true,
+      "bannerAdUnitId": "ca-app-pub-1051945050543673~2387972994",
+      "rewardedAdUnitId": "ca-app-pub-1051945050543673~2387972994"
     }
   }
 }
